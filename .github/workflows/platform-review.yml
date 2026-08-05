@@ -11,7 +11,7 @@ on:
 permissions: {}
 jobs:
   forward:
-    if: github.event.issue.pull_request && startsWith(github.event.comment.body, '/review')
+    if: github.event.issue.pull_request && (startsWith(github.event.comment.body, '/review') || startsWith(github.event.comment.body, '/register') || startsWith(github.event.comment.body, '/join'))
     runs-on: ubuntu-latest
     steps:
       - name: Forward to the reviewer service
