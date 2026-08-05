@@ -91,3 +91,4 @@ Requirements: your repo is in `members.yaml` with a review allowance, and the pl
 
 ## How review works
 Open a pull request → the review flow from [`policies`](https://github.com/turingplanet/policies) reads the manifest, installs, runs the tests, lints, scans for security issues, lets the AI reviewer advise — and the **gate** (the hard checks) decides pass/fail. See the [platform overview](https://github.com/turingplanet/agent-legion) for the full picture.
+# change
